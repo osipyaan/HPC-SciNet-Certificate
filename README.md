@@ -6,7 +6,13 @@ Scaling up requires:
 
 # OpenMP
 - multi-node scaling
-- 
+
+## Util commands
+<img width="837" height="241" alt="image" src="https://github.com/user-attachments/assets/375cedb7-1516-475b-8d58-a8a12b96900f" />
+
+htop / jobperf - quantify CPU utilization
+free / jobperf - host memory
+nvidia-smi - GPU utilization and VRAM
 
 # Error debug basics
 
@@ -28,4 +34,6 @@ https://chatbot.scinet.utoronto.ca/ - HPC Support Assistant
 - has access to user's storage quotas
 
 Ideas on optimizing my own HPC use:
-- 
+- Record runtime and resource usage before scaling
+- Efficient checkpointing (?)
+- Run calculations prior on whether higher GPU requests justify increased usage time-costs wise
